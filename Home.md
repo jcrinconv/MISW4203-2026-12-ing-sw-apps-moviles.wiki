@@ -1,1 +1,7 @@
-Welcome to the MISW4203-2026-12-ing-sw-apps-moviles wiki!
+## Inception
+
+## Sprint 1
+
+## Sprint 2
+
+## Sprint 3
