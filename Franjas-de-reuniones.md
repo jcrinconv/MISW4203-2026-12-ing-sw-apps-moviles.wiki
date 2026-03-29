@@ -4,3 +4,5 @@ A continuación se listan las franjas de reuniones establecidas:
 |-----|------|-------|
 | Lunes | 8PM | Virtual (Zoom) |
 | Jueves| 8PM | Virtual (Zoom) |
+
+Se pueden realizar reuniones afuera de estas franjas en caso de ser necesario.
