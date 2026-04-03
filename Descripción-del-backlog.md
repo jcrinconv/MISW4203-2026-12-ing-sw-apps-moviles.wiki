@@ -17,6 +17,7 @@ Al consultar el detalle de una historia, podrá obervar que cada una cuenta con 
 | **Descripción**             |  | 
 | **Puntos HU**               |  |
 | **Criterios de aceptación** |  |
+|                             |  |
 | **Wireframe**               |  |
  
 Al consultar el detalle de una tarea, podrá obervar que cada una cuenta con la siguiente tabla, donde la fila de abajo cuenta con los datos correspondientes. 
