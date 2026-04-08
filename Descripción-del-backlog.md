@@ -9,7 +9,7 @@ El backlog se encuentra dividido por sprints, donde cada uno tiene las historias
 
 <img width="450" height="261" alt="image" src="https://github.com/user-attachments/assets/d2ef92a1-d46c-428b-a9eb-b65b7ed5a44a" />
 
-Al consultar el detalle de una historia, podrá obervar que cada una cuenta con la siguiente tabla, donde la columna derecha cuenta con los datos correspondientes. 
+Por otro lado, al consultar el detalle de una historia, podrá obervar que cada una cuenta con la siguiente tabla, donde la columna derecha cuenta con los datos correspondientes. 
 
 | Identificador | HUXX |
 | --------------|------|
