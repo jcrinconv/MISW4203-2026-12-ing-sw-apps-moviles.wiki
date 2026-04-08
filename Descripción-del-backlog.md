@@ -27,6 +27,6 @@ Al consultar el detalle de una tarea, podrá obervar que cada una cuenta con la 
 
 ## Tablero de tareas
 
-El tablero de tareas cuenta con las historias de usuario y tareas creadas en el backlog, divididas en 5 columnas: ToDo, Diseño, Implementación, Integración, Pruebas. Los ítems están agrupados por sprint, y si gusta filtrarlos, puede hacer uso de los labels _historia_ y _tarea_.
+El tablero de tareas cuenta con las historias de usuario y tareas creadas en el backlog, divididas en 5 columnas: ToDo, Diseño, Implementación, Integración, Pruebas. Los ítems están agrupados por sprint y, si gusta filtrarlos, puede hacer uso de los labels _historia_ y _tarea_.
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/e92f37b7-6487-44ce-b1c4-ff587a6c361c" />
