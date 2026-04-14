@@ -1,4 +1,4 @@
 ## Semana 1
-- [Reunión 13/04/26]()
+- [Reunión lunes 13/04/26]()
 
 ## Semana 2
