@@ -2,7 +2,7 @@ Durante la fase de Inception, el equipo demostró su disposición para trabajar 
 
 Cada reunión fue un espacio de discusión respetuosa en la que se distribuía equitativamente la carga, se expresaban ideas sobre cómo abordar cada entregable, y se revisaba o corregía el trabajo terminado. Si alguno quería trabajar en algo en particular, se respetaba su decisión, y, en caso de que no hubiera preferencia, se hacía uso de una ruleta.
 
-En concreto, esta fase se destacó por ser, en su mayoría, documentación, pero eso no significó que hubo menos esfuerzo: cada integrante contribuyó diligentemente en la descripción de las historias y tareas, en la construcción del wireframe navegable, y en la elaboración de la wiki.
+En concreto, esta fase se destacó por ser, en su mayoría, documentación, pero eso no significó que hubiera menos esfuerzo: cada integrante contribuyó diligentemente en la descripción de las historias y tareas, en la construcción del wireframe navegable, y en la elaboración de la wiki.
 
 Los miembros también demostraron iniciativa para trabajar, pues cada uno empezaba desde temprano en la semana. Esto fue clave, dado que los avances permitieron recibir comentarios de mejora.
 
