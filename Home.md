@@ -8,6 +8,8 @@
 - [Evidencia de reuniones](./reuniones-inception)
 
 ## Sprint 1
+- [Diseño de arquitectura](./diseño-de-arquitectura)
+- [Estrategia de pruebas](./estrategia-de-pruebas)
 - [Retrospectiva Inception](./retrospectiva-inception)
 - [Evidencia de reuniones](./reuniones-sprint-1)
 
