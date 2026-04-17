@@ -22,7 +22,7 @@ En adición, creamos un atributos personalizado llamado _Story points_ para escr
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6d53046d-0d90-4452-8d60-59247b3f2380" />
 
-Al consultar el detalle de una tarea, podrá obervar que cada una cuenta con la siguiente tabla, donde la fila de abajo cuenta con los datos correspondientes. 
+Por último, al consultar el detalle de una tarea, podrá obervar que cada una cuenta con la siguiente tabla, donde la fila de abajo cuenta con los datos correspondientes. 
 
 | Descripción | Tiempo estimado | Tiempo real |
 |------------ |-----------------|-------------|
