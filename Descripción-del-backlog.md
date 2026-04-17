@@ -15,9 +15,13 @@ Por otro lado, al consultar el detalle de una historia, podrá obervar que cada 
 | --------------|------|
 | **Nombre**                  |  |
 | **Descripción**             |  | 
-| **Puntos HU**               |  |
 | **Criterios de aceptación** |  |
 | **Wireframe**               |  |
+
+En adición, creamos un atributos personalizado llamado _Story points_ para escriber los puntos HU de cada historia. Este atirbuto se puede ver como una columna al lado de cada HU.
+
+<img height="166" alt="image" src="https://github.com/user-attachments/assets/1a3340c5-90f6-4884-ae83-927b9cad54ea" />
+
  
 Al consultar el detalle de una tarea, podrá obervar que cada una cuenta con la siguiente tabla, donde la fila de abajo cuenta con los datos correspondientes. 
 
