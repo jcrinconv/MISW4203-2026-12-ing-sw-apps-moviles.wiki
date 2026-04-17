@@ -7,3 +7,5 @@ Para calcular los puntos HU de cada historia, hicimos uso del método _Planning 
 Una vez asignados los puntos, los resultados fueron escritos en la columna _Story points_ del backlog.
 
 <img height="500" alt="Captura de pantalla 2026-04-17 134003" src="https://github.com/user-attachments/assets/fc270a9c-233f-443d-9e06-beb74003e180" />
+
+> Aclaración: puede que esta columna no se vea al lado del nombre de la historia, sino de últimas.
