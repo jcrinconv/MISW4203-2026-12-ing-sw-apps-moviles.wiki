@@ -18,7 +18,7 @@ Por otro lado, al consultar el detalle de una historia, podrá obervar que cada 
 | **Criterios de aceptación** |  |
 | **Wireframe**               |  |
 
-En adición, creamos un atributos personalizado llamado _Story points_ para escribir los puntos HU de cada historia. Este atributo se puede ver como una columna a la derecha del nombre de la HU, o también puede consultarse en el detalle.
+En adición, creamos un atributos personalizado llamado _Story points_ para escribir los puntos HU de cada historia. Este atributo se puede ver como una columna en el backlog, o también puede consultarse en el detalle.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6d53046d-0d90-4452-8d60-59247b3f2380" />
 
