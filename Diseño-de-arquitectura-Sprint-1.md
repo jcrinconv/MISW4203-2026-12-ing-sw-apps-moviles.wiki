@@ -5,3 +5,9 @@
 > Para ver una versión más agrandada del diagrama, dar click en la imagen.
 
 El diagrama de clases decribe 
+
+Se debe tener en cuenta que este diagrama incluye clases de iteraciones posteriores, pero las clases relevantes al Sprint 1 están de color TODO. También, la clase Artista 
+
+## Diagrama de paquetes
+
+## Diagrama de componentes
