@@ -9,7 +9,7 @@
 
 > Para ver una versión más agrandada del diagrama, dar click en la imagen.
 
-Este diagrama describe la relación entre las distintas clases que hacen parte de la aplicación Vinilos. Aquí se puede observar 
+Este diagrama describe la relación entre las distintas clases que hacen parte de la aplicación Vinilos, mediante el patrón MVVM. Aquí se puede observar la organización del código en capas con responsabilidades separadas: los Fragments muestran la información y capturan interacciones del usuario, los ViewModels actúan como puente exponiendo datos reactivos mediante LiveData, los Repositories abstraen el origen de los datos, y los RemoteDataSources junto con los ApiServices ejecutan las llamadas HTTP al backend. Esta separación garantiza que cada capa solo conozca a su inmediata adyacente, haciendo el código más mantenible, testeable y escalable.
 
 Algunas convenciones para tener en cuenta:
 
