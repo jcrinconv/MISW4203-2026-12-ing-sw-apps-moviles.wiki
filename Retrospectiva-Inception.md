@@ -1,11 +1,19 @@
-Durante la fase de Inception, el equipo demostró su disposición para trabajar y entregar resultados de calidad. En las dos semanas de trabajo, cada miembro asistió a las reuniones establecidas y se encargó de su parte asignada del trabajo, siguiendo los instructivos del enunciado y las recomendaciones de los profesores y tutores.
+Para la retrospectiva de Inception, hicimos uso del método Estrella de Mar. Para ello, realizamos las siguientes actividades:
 
-Cada reunión fue un espacio de discusión respetuosa en la que se distribuía equitativamente la carga, se expresaban ideas sobre cómo abordar cada entregable, y se revisaba o corregía el trabajo terminado. Si alguno quería trabajar en algo en particular, se respetaba su decisión, y, en caso de que no hubiera preferencia, se hacía uso de una ruleta.
+1. Ubicación de ideas en la estrella.
+2. Agrupación de ideas similares.
+3. Votación por las ideas más importantes.
+4. Establecimiento de compromisos.
+5. Planteamiento de acciones de mejora.
 
-En concreto, esta fase se destacó por ser, en su mayoría, documentación, pero eso no significó que hubiese menos esfuerzo: cada integrante contribuyó de manera diligente en la descripción de las historias y tareas, en la construcción del wireframe navegable, y en la elaboración de la wiki.
+La grabación de esto la puede encontrar en el siguiente enlace:
 
-Los miembros también demostraron iniciativa para trabajar, pues cada uno empezaba desde temprano en la semana. Esto fue clave, dado que los avances permitieron recibir comentarios de mejora.
+- [Retrospectiva Inception - Equipo 15](https://youtu.be/nz0OlLbhbno)
 
-Adicionalmente, la comunicación fue efectiva: el equipo estuvo atento a los mensajes y, cuando surgieron inconvenientes, estos fueron oportunamente informados y solucionados.
+Asimismo, puede acceder al tablero construido en el siguiente enlace:
 
-En suma, no se observan aspectos a corregir, el equipo realizó un buen trabajo en esta fase, y se espera que continúe con la misma disposición en las semanas posteriores.
+- [Estrella de mar Inception](https://miro.com/app/board/uXjVGgfb8r0=/?share_link_id=830274283349)
+
+Las acciones de mejora planteadas al final de la retrospectiva se encuentran a continuación:
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/967e875d-c79f-4500-ab44-ff320c707f8b" />
