@@ -1,3 +1,8 @@
+## Tabla de contenido
+- [Diagrama de clases](#diagrama-de-clases)
+- [Diagrama de paquetes](#diagrama-de-paquetes)
+- [Diagrama de componentes](#diagrama-de-componentes)
+
 ## Diagrama de clases
 
 <a href="https://github.com/user-attachments/assets/854fb6d2-1247-4c25-a965-c30ded929112"> <img width="1200" alt="image" src="https://github.com/user-attachments/assets/854fb6d2-1247-4c25-a965-c30ded929112" /> </a>
