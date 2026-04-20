@@ -22,5 +22,7 @@ Algunas convenciones para tener en cuenta:
 Se debe tener en cuenta que este diagrama incluye clases de iteraciones posteriores, pero las clases relevantes al Sprint 1 están de color azul. También, la clase Artista, de momento, hace referencia a un _músico_, no a músicos y bandas. Esta fue la interpretación del grupo sobre la definición de artista. Sin embargo, en caso de hacer referencia a bandas también, el digrama de clases será actualizado para el Sprint 2, dado que la implementación de las historias de usuario relacionadas a artistas está planeada para esta fase.
 
 ## Diagrama de paquetes
+<img width="751" height="611" alt="packages" src="https://github.com/user-attachments/assets/70b1198f-b064-417f-86d7-8e64cefc1a1a" />
 
 ## Diagrama de componentes
+<img width="1119" height="452" alt="components" src="https://github.com/user-attachments/assets/108511fc-9019-4594-9ae5-61baaf6d0759" />
