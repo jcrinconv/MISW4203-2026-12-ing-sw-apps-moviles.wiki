@@ -1,4 +1,4 @@
-Para acceder al mockup navegable, siga las siguientes instrucciones:
+Para acceder al prototipo navegable, siga las siguientes instrucciones:
 
 1. Diríjase al siguiente enlace:
 
