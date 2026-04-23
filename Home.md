@@ -2,9 +2,9 @@
 - [Reglas de trabajo](./reglas-de-trabajo)
 - [Descripción del backlog](./descripción-del-backlog)
 - [Cálculo de puntos HU](./cálculo-de-puntos-hu)
-- [Diseño de UX/UI](https://www.figma.com/design/yQSqJRGoh6ebfcOFwMT2VP/Mockups-Vinilos?node-id=1-69&t=fOrYjJTWxAVgXDih-1)
+- [Diseño de UX/UI](https://stitch.withgoogle.com/projects/2894477050132293702)
     - [Wireframe navegable](https://www.figma.com/proto/yQSqJRGoh6ebfcOFwMT2VP/Wireframe-Vinilos?node-id=1-69&t=5KufzWcxOVDlcM2Q-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A69&show-proto-sidebar=1)
-    - [Mockup navegable](./prototipo-navegable)
+    - [Mockup navegable](./mockup-navegable)
 - [Franjas de reuniones](./franjas-de-reuniones)
 - [Evidencia de reuniones](./reuniones-inception)
 
