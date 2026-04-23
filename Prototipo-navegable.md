@@ -2,7 +2,7 @@ Para acceder al prototipo navegable, siga las siguientes instrucciones:
 
 1. Diríjase al siguiente enlace:
 
-    - [Mockup Vinilos](https://stitch.withgoogle.com/projects/2894477050132293702)
+- [Mockup Vinilos](https://stitch.withgoogle.com/projects/2894477050132293702)
 
 2. Dé doble click en el objeto que dice "Prototipo"
 
