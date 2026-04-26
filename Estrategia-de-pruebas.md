@@ -2,7 +2,7 @@
 [Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/b_zuniga_uniandes_edu_co/IQDEyR8ucQGQRb85MbZZef15AZrsh7V4q676P-vngxwq6D4?e=IwSXkC)
 
 ## Reporte de pruebas
-[Documento de reporte de pruebas]()
+[Documento de reporte de pruebas](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Reporte-resultado-de-pruebas-Sprint-1)
 
 ## Resultado de pruebas usando espresso
 ```
