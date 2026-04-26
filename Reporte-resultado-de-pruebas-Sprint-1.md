@@ -236,9 +236,9 @@ Resultado: 2 hallazgos.
 | **Positivo: Orden alfabético descendente** | Álbumes ordenados Z-A | 📋 Hallazgo: | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/25b94353-ff63-4d90-bd7b-794a9a3612f0" /> |
 | **Positivo: Orden por fecha ascendente** | Álbumes más antiguos primero | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/619e7365-ba9d-49da-94d0-6025e1acfcb8" /> |
 | **Positivo: Orden por fecha descendente** | Álbumes más recientes primero | ✅ | 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/0822a863-f2dc-403f-9009-f17c47bc1d85" />
+<img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/0822a863-f2dc-403f-9009-f17c47bc1d85" />
  |
-| **Negativo: Búsqueda sin resultados** | Campo de búsqueda que no coincida = lista vacía | ✅ | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/6fef4d1b-a70a-47dd-90d2-6b14e80b0c08" /> |
+| **Negativo: Búsqueda sin resultados** | Campo de búsqueda que no coincida = lista vacía | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/6fef4d1b-a70a-47dd-90d2-6b14e80b0c08" /> |
 | **Positivo: Tipografía correcta** | Verificar que la fuente coincida con wireframe | ✅ | - |
 | **Positivo: Tamaño de fuente** | Verificar tamaños según diseño | ✅ | - |
 | **Positivo: Cover visible** | Imagen de cover se carga correctamente | ✅ | 
