@@ -14,7 +14,7 @@ Se ha implementado correctamente la funcionalidad de visualización de álbumes 
 - [HU01-FIX01 - Ajuste aplicar filtros en navegación](https://github.com/users/jcrinconv/projects/2?pane=issue&itemId=180645421&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C62) 
 
 Oportunidades de mejora:
-Se consideran así porque no representan hallazgos ya que el comportamiento fue validado en las pruebas manuales, sin embargo, se plantean como fix/mejoras para incluir en el próximo sprint, gracias a la cobertura que aporta incluirla en pruebas automatizadas.
+Se consideran así porque no representan hallazgos ya que el comportamiento de los escenarios fueron validados en las pruebas manuales, sin embargo, se plantean como fix/mejoras para incluir en el próximo sprint, gracias a la cobertura que aporta incluirlas en pruebas automatizadas.
 - [HU01-FIX02 - Agregar casos negativos en escenarios de evaluación](https://github.com/users/jcrinconv/projects/2/views/2?pane=issue&itemId=180658498&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C63)
 - [HU02-FIX01 - Agregar escenarios de cobertura en casos límites usando pruebas automatizadas](https://github.com/users/jcrinconv/projects/2/views/2?pane=issue&itemId=180659332&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C64)
 
