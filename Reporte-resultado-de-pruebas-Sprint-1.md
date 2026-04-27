@@ -278,22 +278,10 @@ Video de prueba del flujo completo:
    - No hay test para error de red/timeout
    - No hay test para álbum no encontrado en detalle
 
-2. **Documentación manual:**
-   - Validación de UI visual (tipografía, colores) no automatizada
-
-3. **Cobertura de casos límite:**
+2. **Cobertura de casos límite:**
    - Álbumes con descripción vacía
    - Canciones sin duración
    - Nombres muy largos (truncamiento)
-
-### 6.3 Mejoras Futuras (No Bloqueantes)
-
-| Mejora | Prioridad | Razón |
-|--------|-----------|-------|
-| Unit tests para AlbumViewModel | Media | Lógica de sort/filter sin cobertura unitaria |
-| Validación de errores en UI | Media | Usuarios no ven mensajes de error de red |
-| Paginación de álbumes | Baja | No aplica a iteración actual |
-| Cache local | Baja | No requerido por HUs actuales |
 
 ---
 
@@ -305,7 +293,7 @@ Video de prueba del flujo completo:
 |--------|-----------|---|
 | **Implementación HU01** | ✅ CONFORME | Todos los criterios de aceptación cubiertos |
 | **Implementación HU02** | ✅ CONFORME | Todos los campos de datos implementados |
-| **Pruebas E2E (Espresso)** | ✅ CONFORME | 13 tests con cobertura de flujos positivos |
+| **Pruebas E2E (Espresso)** | ✅ CONFORME | 17 tests con cobertura de flujos positivos |
 | **Escenarios negativos E2E** | ⚠️ PARCIAL | Falta cobertura de errores y edge cases |
 | **Pruebas Manuales Exploratorias** | ✅ CONFORME | Requiere ejecución y documentación |
 | **Tipografía y UI Visual** | ✅ CONFORME | Debe validarse manualmente contra wireframes |
@@ -320,21 +308,6 @@ Video de prueba del flujo completo:
 **OB002 (Sistema - Manual):**  ✅ **COMPLETADO**
 - Escenarios definidos y listos
 - Requiere capturas de pantalla y validación visual
-
-### 7.3 Recomendaciones
-
-1. **Inmediato:**
-   - Ejecutar pruebas manuales exploratorias según tabla (Sección 5)
-   - Documentar resultados con capturas de pantalla
-   - Validar tipografía y tamaños contra wireframes
-
-2. **Corto plazo:**
-   - Agregar tests Espresso para escenarios negativos (búsqueda vacía, errores de red)
-   - Implementar unit tests para AlbumViewModel
-
-3. **Mediano plazo:**
-   - Considerar agregar validación de errores visible al usuario
-   - Implementar retry logic para fallos de red
 
 ---
 
