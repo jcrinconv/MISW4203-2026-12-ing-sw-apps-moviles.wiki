@@ -253,7 +253,7 @@ Resultado: 2 hallazgos.
 | **Negativo: Intento de acceso directo** | Al regresar se mantiene el filtro de búsqueda u orden | 📋 Hallazgo: Al aplicar un filtro de búsqueda, ingresar al detalle de un álbum y regresar, el criterio de filtro no se aplica  | <img width="240" height="440" alt="image" src="https://github.com/user-attachments/assets/f4d9062f-cbb7-45f0-8340-9ec17c853fe7" /> |
 
 Video de prueba del flujo completo:
-[Uploading Screen_recording_20260426_205951.webm…]()
+[Screen_recording_20260426_205951.webm](https://github.com/user-attachments/assets/0fb5a382-afd1-487b-b07f-0920774f8507)
 
 ---
 
