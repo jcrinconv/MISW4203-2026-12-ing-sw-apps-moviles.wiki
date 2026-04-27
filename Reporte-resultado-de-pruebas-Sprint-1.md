@@ -101,8 +101,6 @@ Sistema        │ Funcional, caja negra,  │ Manual (Verificación)│ OB002  
 
 **Brechas identificadas:**
 - ❌ No hay test para búsqueda con resultado vacío (escenario negativo)
-- ❌ No hay test para ordenamiento ascendente vs descendente visiblemente
-- ❌ No hay test para búsqueda case-insensitive explícito
 
 ---
 
@@ -250,7 +248,7 @@ Resultado: 2 hallazgos.
 | **Positivo: Navegación hacia atrás** | Back button regresa a lista | ✅ | - |
 | **Positivo: Cover alta resolución** | Imagen del cover se muestra correcta | ✅ | - |
 | **Positivo: Tipografía detalles** | Fuentes coinciden con diseño | ✅ | - |
-| **Negativo: Intento de acceso directo** | Al regresar se mantiene el filtro de búsqueda u orden | 📋 Hallazgo: Al aplicar un filtro de búsqueda, ingresar al detalle de un álbum y regresar, el criterio de filtro no se aplica  | <img width="240" height="440" alt="image" src="https://github.com/user-attachments/assets/f4d9062f-cbb7-45f0-8340-9ec17c853fe7" /> |
+| **Negativo: Intento de acceso directo** | Al regresar se mantiene el filtro de búsqueda u orden | 📋 Hallazgo: Al aplicar un filtro de búsqueda, ingresar al detalle de un álbum y regresar, el criterio de filtro no se aplica. [Link ISSUE](https://github.com/users/jcrinconv/projects/2?pane=issue&itemId=180645421&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C62)| <img width="240" height="440" alt="image" src="https://github.com/user-attachments/assets/f4d9062f-cbb7-45f0-8340-9ec17c853fe7" /> |
 
 Video de prueba del flujo completo:
 [Screen_recording_20260426_205951.webm](https://github.com/user-attachments/assets/0fb5a382-afd1-487b-b07f-0920774f8507)
