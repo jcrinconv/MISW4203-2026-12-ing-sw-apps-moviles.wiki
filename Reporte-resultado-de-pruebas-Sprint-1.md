@@ -131,7 +131,6 @@ Sistema        │ Funcional, caja negra,  │ Manual (Verificación)│ OB002  
 **Brechas identificadas:**
 - ❌ No hay test para álbum no encontrado (404)
 - ❌ No hay test para error de red/carga
-- ❌ No hay validación de contenido de tracks (solo estructura)
 
 ---
 
@@ -223,7 +222,7 @@ interface AlbumRepository {
 Según TNT, nivel Sistema requiere pruebas manuales exploratorias basadas en criterios de aceptación:
 
 Nota:
-En algunos casos se suman fotos de las pantallas evidencias, en los que no, se presenta el criterio evaluado al final de esta sección.
+En algunos casos se suman fotos de las pantallas evidencias, en los que no, se presenta el criterio evaluado al final de esta sección con el video adjunto.
 
 Resultado: 2 hallazgos.
 
@@ -231,19 +230,15 @@ Resultado: 2 hallazgos.
 
 | Escenario | Criterio de Aceptación | Resultado | Pantalla |
 |-----------|---|---|---|
-| **Positivo: Búsqueda funcional** | Escribir nombre parcial debe filtrar | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/513ab7d6-f5ae-46b9-be46-315efad533b0" /> |
-| **Positivo: Orden alfabético ascendente** | Álbumes ordenados A-Z | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/21b6ffbe-8216-4d00-a94c-32ea177385f4" />|
-| **Positivo: Orden alfabético descendente** | Álbumes ordenados Z-A | 📋 Hallazgo: | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/25b94353-ff63-4d90-bd7b-794a9a3612f0" /> |
-| **Positivo: Orden por fecha ascendente** | Álbumes más antiguos primero | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/619e7365-ba9d-49da-94d0-6025e1acfcb8" /> |
-| **Positivo: Orden por fecha descendente** | Álbumes más recientes primero | ✅ | 
-<img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/0822a863-f2dc-403f-9009-f17c47bc1d85" />
- |
-| **Negativo: Búsqueda sin resultados** | Campo de búsqueda que no coincida = lista vacía | ✅ | <img width="180" height="440" alt="image" src="https://github.com/user-attachments/assets/6fef4d1b-a70a-47dd-90d2-6b14e80b0c08" /> |
+| **Positivo: Búsqueda funcional** | Escribir nombre parcial debe filtrar | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/dde04d16-5c36-47ed-990d-2c32da8a1d08" /> |
+| **Positivo: Orden alfabético ascendente** | Álbumes ordenados A-Z | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/35a8eee2-f024-41f6-829e-65e141549958" /> |
+| **Positivo: Orden alfabético descendente** | Álbumes ordenados Z-A | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/ec82e86c-3a00-4a9d-9c6e-b3df52f5c4a7" /> |
+| **Positivo: Orden por fecha ascendente** | Álbumes más antiguos primero | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/0fa507dd-ef54-471d-9c2c-4eae25cf752b" /> |
+| **Positivo: Orden por fecha descendente** | Álbumes más recientes primero | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/5271fa30-517f-40c0-b98e-9888bb78e9f6" /> |
+| **Negativo: Búsqueda sin resultados** | Campo de búsqueda que no coincida = lista vacía | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/8c9d58b9-6436-4cdc-bdd9-4cbdb9185e5c" /> |
 | **Positivo: Tipografía correcta** | Verificar que la fuente coincida con wireframe | ✅ | - |
 | **Positivo: Tamaño de fuente** | Verificar tamaños según diseño | ✅ | - |
-| **Positivo: Cover visible** | Imagen de cover se carga correctamente | ✅ | 
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/f37d2d74-39da-4a09-8050-3fcc93d5e927" />
- |
+| **Positivo: Cover visible** | Imagen de cover se carga correctamente | ✅ | <img width="200" height="440" alt="image" src="https://github.com/user-attachments/assets/f3af9c54-08e6-454c-970d-49e3507a2b3a" /> |
 | **Positivo: Navegación a detalle** | Click en álbum abre pantalla de detalles | ✅ | - |
 
 #### HU02 - Pruebas Manuales Exploratorias:
@@ -255,12 +250,10 @@ Resultado: 2 hallazgos.
 | **Positivo: Navegación hacia atrás** | Back button regresa a lista | ✅ | - |
 | **Positivo: Cover alta resolución** | Imagen del cover se muestra correcta | ✅ | - |
 | **Positivo: Tipografía detalles** | Fuentes coinciden con diseño | ✅ | - |
-| **Negativo: Intento de acceso directo** | Al regresar se mantiene el filtro de búsqueda u orden | 📋 Hallazgo: Al aplicar un filtro de búsqueda, ingresar al detalle de un álbum y regresar, el criterio no se aplica  | - |
+| **Negativo: Intento de acceso directo** | Al regresar se mantiene el filtro de búsqueda u orden | 📋 Hallazgo: Al aplicar un filtro de búsqueda, ingresar al detalle de un álbum y regresar, el criterio de filtro no se aplica  | <img width="240" height="440" alt="image" src="https://github.com/user-attachments/assets/f4d9062f-cbb7-45f0-8340-9ec17c853fe7" /> |
 
-
-[Screen_recording_20260426_163715.webm](https://github.com/user-attachments/assets/7f5d9e01-ca20-4150-a318-c8daff851d9f)
-
-
+Video de prueba del flujo completo:
+[Uploading Screen_recording_20260426_205951.webm…]()
 
 ---
 
@@ -315,8 +308,8 @@ Resultado: 2 hallazgos.
 | **Implementación HU02** | ✅ CONFORME | Todos los campos de datos implementados |
 | **Pruebas E2E (Espresso)** | ✅ CONFORME | 13 tests con cobertura de flujos positivos |
 | **Escenarios negativos E2E** | ⚠️ PARCIAL | Falta cobertura de errores y edge cases |
-| **Pruebas Manuales Exploratorias** | 📋 PENDIENTE | Requiere ejecución y documentación |
-| **Tipografía y UI Visual** | 📋 PENDIENTE | Debe validarse manualmente contra wireframes |
+| **Pruebas Manuales Exploratorias** | ✅ CONFORME | Requiere ejecución y documentación |
+| **Tipografía y UI Visual** | ✅ CONFORME | Debe validarse manualmente contra wireframes |
 | **Arquitectura y Código** | ✅ EXCELENTE | Implementación limpia siguiendo MVVM |
 
 ### 7.2 Criterios de Aceptación
@@ -325,7 +318,7 @@ Resultado: 2 hallazgos.
 - Flujo feliz automatizado (navegación, visualización de lista y detalles)
 - Escenarios positivos cubiertos por Espresso
 
-**OB002 (Sistema - Manual):** 📋 **PENDIENTE EJECUCIÓN**
+**OB002 (Sistema - Manual):**  ✅ **COMPLETADO**
 - Escenarios definidos y listos
 - Requiere capturas de pantalla y validación visual
 
@@ -388,12 +381,5 @@ Líneas de código:            ~500 (lógica + UI)
 
 ### 9.2 Documentación Referencia
 
-- Estrategia de Pruebas: Documento SharePoint (2.4 TNT)
-- GitHub Project: Historias de Usuario
-- Git Branch: feature/HU01-T02-albums-list
-
----
-
-**Reporte generado por:** Claude Code  
-**Fecha:** 2026-04-24  
-**Versión:** 1.0
+- Estrategia de Pruebas: [Documento SharePoint](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/estrategia-de-pruebas)
+- GitHub Project: [Historias de Usuario](https://github.com/users/jcrinconv/projects/2/views/2)
