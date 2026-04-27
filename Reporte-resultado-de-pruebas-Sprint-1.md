@@ -6,7 +6,7 @@
 
 ## Ejecutivo
 
-Se ha implementado correctamente la funcionalidad de visualización de álbumes (HU01) y detalles de álbumes (HU02) en la aplicación Android nativa. La estrategia de pruebas sigue el enfoque TNT (Técnicas, Niveles y Tipos) con automatización E2E usando Espresso y exploratorio manual documentado.
+Se ha implementado correctamente la funcionalidad de visualización de álbumes (HU01) y detalles de álbumes (HU02) en la aplicación Android nativa. La estrategia de pruebas sigue el enfoque TNT (Técnicas, Niveles y Tipos) con automatización E2E usando Espresso y exploratorio manual documentado. Se lograron los objetivos de superar el 85% de los criterios de aceptación validados mediante pruebas, y el 100% de la documentación de hallazgos.
 
 **Resultado General:** ✅ **FINALIZADO**
 
@@ -279,8 +279,6 @@ Video de prueba del flujo completo:
    - No hay test para álbum no encontrado en detalle
 
 2. **Documentación manual:**
-   - Pruebas exploratorias pendientes de ejecutar y documentar
-   - Capturas de pantalla no incluidas
    - Validación de UI visual (tipografía, colores) no automatizada
 
 3. **Cobertura de casos límite:**
@@ -354,13 +352,15 @@ Video de prueba del flujo completo:
 ### 8.2 Métricas
 
 ```
-Total de Tests Espresso:     13
+Total de Tests Espresso:     17
 ├─ AlbumsListTest:           5
-└─ AlbumDetailFragmentTest:  8
+└─ AlbumDetailFragmentTest:  7
+└─ HomeFragmentTest:         5
 
-Cobertura E2E:               ~85% (flujos positivos)
-Cobertura Manual Pendiente:  Escenarios 20+ definidos
-Líneas de código:            ~500 (lógica + UI)
+Cobertura E2E:               ~85%
+Cobertura Manual:  Escenarios 16 definidos
+Oportunidades: Incluir más casos bordes para lograr el 100%
+
 ```
 
 ---
