@@ -16,7 +16,7 @@ Por otro lado, al consultar el detalle de una historia, podrá obervar que cada 
 | **Nombre**                  |  |
 | **Descripción**             |  | 
 | **Criterios de aceptación** |  |
-| **Wireframe**               |  |
+| **Mockup**                  |  |
 
 En adición, creamos un atributos personalizado llamado _Story points_ para escribir los puntos HU de cada historia. Este atributo se puede ver como una columna en el backlog, o también puede consultarse en el detalle.
 
