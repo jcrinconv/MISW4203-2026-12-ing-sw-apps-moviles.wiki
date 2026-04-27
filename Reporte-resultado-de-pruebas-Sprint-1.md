@@ -10,6 +10,9 @@ Se ha implementado correctamente la funcionalidad de visualización de álbumes 
 
 **Resultado General:** ✅ **FINALIZADO**
 
+**Link Issues identificadas**
+- [HU01-FIX01 - Ajuste aplicar filtros en navegación](https://github.com/users/jcrinconv/projects/2?pane=issue&itemId=180645421&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C62) 
+
 ---
 
 ## 1. Análisis de Implementación
