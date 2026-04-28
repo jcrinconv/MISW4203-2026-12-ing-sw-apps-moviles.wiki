@@ -14,5 +14,9 @@
 - [Evidencia de reuniones](./reuniones-sprint-1)
 
 ## Sprint 2
+- [Retrospectiva Sprint 1](./retrospectiva-sprint-1)
+- [Diseño de arquitectura](./diseño-de-arquitectura-sprint-2)
+- [Estrategia de pruebas](./estrategia-de-pruebas-sprint-2)
+- [Evidencia de reuniones](./reuniones-sprint-2)
 
 ## Sprint 3
