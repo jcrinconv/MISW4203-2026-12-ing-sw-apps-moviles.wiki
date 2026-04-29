@@ -25,4 +25,4 @@ Se debe tener en cuenta que aquellas clases en color azul son las que serán des
 <img width="751" height="611" alt="packages" src="https://github.com/user-attachments/assets/70b1198f-b064-417f-86d7-8e64cefc1a1a" />
 
 ## Diagrama de componentes
-<img width="1119" alt="components" src="https://github.com/user-attachments/assets/108511fc-9019-4594-9ae5-61baaf6d0759" />
+<img height="450" alt="components" src="https://github.com/user-attachments/assets/108511fc-9019-4594-9ae5-61baaf6d0759" />
