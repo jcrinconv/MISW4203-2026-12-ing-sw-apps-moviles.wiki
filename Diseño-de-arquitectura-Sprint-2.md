@@ -19,7 +19,7 @@ Algunas convenciones se listan a continuación:
 | <img width="23" alt="image" src="https://github.com/user-attachments/assets/88ffc614-869f-47ef-a9e8-bd849c771f17" /> | Interfaz |
 | <img width="23" alt="image" src="https://github.com/user-attachments/assets/59bb5eec-f3af-48cc-8aa1-07805a237ef6" /> | Enumeración |
 
-Se debe tener en cuenta que aquellas clases en color azul son las que serán desarrolladas en el Sprint 2, y la clase en color morado será modificada. Algo a resaltar es que no necesariamente todos los métodos o atributos van a ser implementados en esta fase: todo lo relacionado al _detalle_ de un coleccionista está programado para el Sprint 3, y solo los componentes necesarios para el listado de coleccionistas están planeados para el Sprint 2.
+Se debe tener en cuenta que aquellas clases en color azul son las que serán desarrolladas en el Sprint 2, y la clase en color morado será modificada. Además, es importante mencionar que no necesariamente todos los métodos o atributos van a ser implementados en esta fase: todo lo relacionado al _detalle_ de un coleccionista está programado para el Sprint 3, y solo los componentes necesarios para el listado de coleccionistas están planeados para el Sprint 2.
 
 ## Diagrama de paquetes
 <img width="751" height="611" alt="packages" src="https://github.com/user-attachments/assets/70b1198f-b064-417f-86d7-8e64cefc1a1a" />
