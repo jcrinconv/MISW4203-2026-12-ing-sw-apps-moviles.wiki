@@ -5,7 +5,7 @@
 
 ## Diagrama de clases
 
-<a href="https://github.com/user-attachments/assets/9786be32-443b-4975-b8d4-3fa795553f11"> <img width="1200" alt="image" src="https://github.com/user-attachments/assets/9786be32-443b-4975-b8d4-3fa795553f11" /> </a>
+<a href="https://github.com/user-attachments/assets/ce788db2-ab4f-4715-9b7a-b8992c270234"> <img width="1200" alt="image" src="https://github.com/user-attachments/assets/ce788db2-ab4f-4715-9b7a-b8992c270234" /> </a>
 
 > Para ver una versión más agrandada del diagrama, dar click en la imagen.
 
