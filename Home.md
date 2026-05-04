@@ -10,7 +10,7 @@
 ## Sprint 1
 - [Retrospectiva Inception](./retrospectiva-inception)
 - [Diseño de arquitectura](./diseño-de-arquitectura-sprint-1)
-- [Estrategia de pruebas](./estrategia-de-pruebas)
+- [Estrategia de pruebas](./estrategia-de-pruebas-sprint-1)
 - [Evidencia de reuniones](./reuniones-sprint-1)
 
 ## Sprint 2
