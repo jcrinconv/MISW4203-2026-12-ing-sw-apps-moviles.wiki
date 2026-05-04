@@ -1,6 +1,6 @@
 La gráfica de velocidad del Sprint 1 se encuentra a continuación:
 
-<img width="900" alt="chart" src="https://github.com/user-attachments/assets/d5aebbd5-52ba-4eb6-bfa9-f7bbf5456137" />
+<img width="900" alt="chart" src="https://github.com/user-attachments/assets/de892a52-c37e-4013-9470-49cea1dd7959" />
 
 Puede ver una versión interactiva [aquí](https://github.com/users/jcrinconv/projects/2/insights/2).
 
