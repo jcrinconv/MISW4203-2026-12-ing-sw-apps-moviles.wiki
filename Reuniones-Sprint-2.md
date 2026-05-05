@@ -3,4 +3,4 @@
 - [Reunión jueves 30/04/26](https://youtu.be/tF0amBtqetA)
 
 ## Semana 6
-
+- [Reunión lunes 04/05/26](https://youtu.be/qdfKJpp3LAs)
