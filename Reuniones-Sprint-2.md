@@ -4,3 +4,4 @@
 
 ## Semana 6
 - [Reunión lunes 04/05/26](https://youtu.be/qdfKJpp3LAs)
+- [Reunión jueves 07/05/26](https://youtu.be/Gq7EK3G2ViQ)
