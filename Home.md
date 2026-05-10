@@ -19,7 +19,7 @@
 - [Diseño de arquitectura](./diseño-de-arquitectura-sprint-2)
 - [Estrategia de pruebas](./estrategia-de-pruebas-sprint-2)
 - [Micro optimizaciones](./micro-optimizaciones)
-- [Perfilamiento](https://uniandes-my.sharepoint.com/:x:/g/personal/l_restrepop_uniandes_edu_co/IQCo_B3qvJLvQKTCt_71Ue0yAeptMgws0lv6kyg7E_LIFGc)
+- [Perfilamiento](./perfilamiento-sprint-2)
 - [Evidencia de reuniones](./reuniones-sprint-2)
 
 ## Sprint 3
