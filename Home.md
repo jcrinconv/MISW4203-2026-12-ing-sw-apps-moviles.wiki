@@ -18,6 +18,8 @@
 - [Velocidad Sprint 1](./velocidad-sprint-1)
 - [Diseño de arquitectura](./diseño-de-arquitectura-sprint-2)
 - [Estrategia de pruebas](./estrategia-de-pruebas-sprint-2)
+- [Micro optimizaciones](./micro-optimizaciones)
+- [Perfilamiento](./perfilamiento-de-la-app)
 - [Evidencia de reuniones](./reuniones-sprint-2)
 
 ## Sprint 3
