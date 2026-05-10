@@ -2,7 +2,7 @@ Para las micro optimizaciones, se realizó un análisis de la aplicación con Li
 
 - [lint-results-debug.html](https://github.com/user-attachments/files/27574369/lint-results-debug.html)
 
-Basado en estas sugerencias, se realizaron las micro optimizaciones listadas abajo. Si desea consultar los cambios en el código fuente, puede dirigirse al PR [Fix/micro optimizations](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/pull/91).
+Basado en estas sugerencias, se realizaron las micro optimizaciones listadas abajo. Si desea consultar los cambios en el código fuente, puede dirigirse al PR [#91 Fix/micro optimizations](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/pull/91).
 
 ### 1. Optimización de Listas (RecyclerView)
 
