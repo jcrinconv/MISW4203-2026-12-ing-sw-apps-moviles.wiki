@@ -19,7 +19,9 @@
 - [Diseño de arquitectura](./diseño-de-arquitectura-sprint-2)
 - [Estrategia de pruebas](./estrategia-de-pruebas-sprint-2)
 - [Micro-optimizaciones](./micro‐optimizaciones-sprint-2)
+- [Estrategia de caching](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Estrategias-de-Caching-%E2%80%90-Optimizaci%C3%B3n-de-Memoria)
 - [Perfilamiento](./perfilamiento-sprint-2)
 - [Evidencia de reuniones](./reuniones-sprint-2)
+
 
 ## Sprint 3
