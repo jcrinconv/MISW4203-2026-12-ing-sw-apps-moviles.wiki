@@ -93,6 +93,9 @@ Las siguientes oportunidades de mejora reportadas en el Sprint 1 fueron implemen
 - ✅ Álbumes asociados (con y sin álbumes)
 - ✅ Error de carga desde API
 
+**Finding reportado respecto a pruebas exploratorias en la navegación detalle de un artista**
+- [HU04-FIX01 - Ajuste en bug visual que modifica el color del listado de albums de un artista](https://github.com/users/jcrinconv/projects/2/views/2?pane=issue&itemId=185958020&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C95)
+
 ---
 
 ### 2.3 HU05 — Consultar listado de coleccionistas
