@@ -1,6 +1,12 @@
-# Reporte de Pruebas: Sprint 2
 **Iteración:** HU03 + HU04 + HU05 (+ robustecimiento HU01, HU02)  
 **Fecha:** 2026-05-10  
+
+**Importante:**
+El presente documento muestra el detalle de las ejecuciones de pruebas e2e con espresso y manuales exploratorias.
+Para ver el detalle del resultado de pruebas de desempeño, por favor dirigirse a sus reportes correspondientes:
+[Micro-optimizaciones](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/micro%E2%80%90optimizaciones-sprint-2)
+[Estrategia de caching](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Estrategias-de-Caching-%E2%80%90-Optimizaci%C3%B3n-de-Memoria)
+[Perfilamiento](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/perfilamiento-sprint-2)
 
 ---
 
