@@ -164,22 +164,31 @@ Sincronización correcta entre operaciones asincrónicas (Retrofit/Coroutines) y
 ## 4. Matriz de Cobertura TNT
 
 ```
-Nivel          │ Tipo                      │ Técnica                │ Objetivo │ Estado
-───────────────┼───────────────────────────┼────────────────────────┼──────────┼────────
-Aceptación     │ E2E, caja negra, +/-      │ Espresso + MockWeb     │ OB001    │ ✅
-               │                           │ (Positivos y Negativos)│          │
-───────────────┼───────────────────────────┼────────────────────────┼──────────┼────────
-Sistema        │ Funcional, caja negra, +/-│ Manual exploratoria    │ OB002    │ ✅
-               │                           │ (CA de HU03, HU04, HU05)│         │
-───────────────┼───────────────────────────┼────────────────────────┼──────────┼────────
-Compatibilidad │ No funcional, dispositivos│ Ejecución en matriz de │ OB003    │ ✅
-               │                           │ 4 dispositivos Android │          │
-───────────────┼───────────────────────────┼────────────────────────┼──────────┼────────
-Resiliencia    │ Estrés, ciclo de vida     │ Background/foreground, │ OB004    │ ✅
-               │                           │ rotación, kill process │          │
-───────────────┼───────────────────────────┼────────────────────────┼──────────┼────────
-Robustez       │ Contextual, manejo errores│ Modo avión, sin red,   │ OB005    │ ✅
-               │                           │ permisos revocados     │          │
+Nivel          │ Tipo                              │ Técnica                                          │ Objetivo │ Estado
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Aceptación     │ E2E, caja negra, +/-              │ Automatizada (Espresso + MockWebServer:           │ OB001    │ ✅
+               │                                   │ escenarios +, - y borde para HU03, HU04, HU05)  │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Aceptación     │ E2E, caja negra, +/-              │ Automatizada (Espresso: robustecimiento HU01 y   │ OB001    │ ✅
+               │                                   │ HU02 con negativos y límites del Sprint 1)       │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ Funcional, caja negra, +/-        │ Manual exploratoria (escenarios desde CA de      │ OB002    │ ✅
+               │                                   │ HU03, HU04 y HU05)                              │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ Funcional, caja negra, +/-        │ Manual (verificación de ordenamiento, búsqueda,  │ OB002    │ ✅
+               │                                   │ navegación, tipografía, presentación visual)     │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ No funcional, caja negra, +/-     │ Manual (ejecución de casos críticos y prioridad  │ OB003    │ ✅
+               │                                   │ media en matriz de dispositivos Android 13-16)   │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ No funcional, caja negra, +/-     │ Manual (ciclo de vida: background/foreground,    │ OB004    │ ✅
+               │                                   │ rotación, persistencia de estado en HU01-HU05)   │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ No funcional, desempeño           │ Perfilamiento (Android Profiler: consumo de      │ OB004    │ ✅
+               │                                   │ memoria y threads por HU, con y sin micro-opt.)  │          │
+───────────────┼───────────────────────────────────┼──────────────────────────────────────────────────┼──────────┼────────
+Sistema        │ Funcional, caja negra, negativa   │ Manual y automatizada (manejo de errores ante    │ OB005    │ ✅
+               │                                   │ pérdida de red, errores HTTP 500/404, resp vacías)│         │
 ```
 
 ---
