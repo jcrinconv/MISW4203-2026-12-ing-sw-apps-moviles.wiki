@@ -8,7 +8,7 @@ El gráfico refleja que las tareas fueron marcadas como terminadas hacia el fina
 
 ### Reflexión sobre la estimación
 
-Consideramos que las HUs de este sprint fueron correctamente estimadas. Durante la fase de Inception, ambas historias fueron asignadas con 3 puntos o, en otras palabras, complejidad media. Esto fue porque, en nuestra opinión, las historias no contaban con un alto nivel de dificultad de desarrollo, pero a su vez eran las primeras a implementar, lo que significaba esfuerzo adicional para el setup del proyecto y la familiarización con las herramientas y tecnologías a usar.
+Consideramos que las HUs de este sprint fueron correctamente estimadas. Durante la fase de Inception, ambas historias fueron asignadas con 3 puntos HU o, en otras palabras, complejidad media. Esto fue porque, en nuestra opinión, las historias no contaban con un alto nivel de dificultad de desarrollo, pero a su vez eran las primeras a implementar, lo que significaba esfuerzo adicional para el setup del proyecto y la familiarización con las herramientas y tecnologías a usar.
 
 Con esto en mente, el esfuerzo dedicado en la primera semana del sprint consistió, en su mayoría, en la elaboración de la documentación (arquitectura, estrategia de pruebas, etc.), construcción del esqueleto del proyecto, y revisión de tutoriales. Así, en la segunda semana todo el esfuerzo fue dedicado a la implementación de las historias, lo que representaría 6 puntos HU por semana, y como el desarrollo de ellas se pudo terminar a tiempo, se puede concluir que la estimación fue adecuada.
 
