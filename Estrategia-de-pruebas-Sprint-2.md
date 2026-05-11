@@ -161,5 +161,4 @@ BUILD SUCCESSFUL in 4m 33s
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
 
 ```
-
-<img width="920" height="540" alt="image" src="https://github.com/user-attachments/assets/6b0aee31-1404-4041-b850-7bddc673ca17" />
+<img width="903" height="918" alt="image" src="https://github.com/user-attachments/assets/a70c9029-d7c7-4652-908f-09a21a8e3520" />
