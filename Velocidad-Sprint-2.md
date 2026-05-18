@@ -4,7 +4,7 @@ La gráfica de velocidad del Sprint 2 se encuentra a continuación:
 
 Puede ver una versión interactiva [aquí](https://github.com/users/jcrinconv/projects/2/insights/4).
 
-El gráfico refleja que cantidad de puntos de historia completadas y faltantes a lo largo de la iteración.
+El gráfico refleja que cantidad de puntos HU completados y puntos HU faltantes a lo largo de la iteración.
 
 ### Reflexión sobre la estimación
 
