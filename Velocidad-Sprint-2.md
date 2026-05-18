@@ -1,6 +1,6 @@
 La gráfica de velocidad del Sprint 2 se encuentra a continuación:
 
-<img height="500" alt="image" src="https://github.com/user-attachments/assets/48c8b459-de98-4ed5-b2e5-1968eda92dfa" />
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/52473674-f4fe-4885-b9cd-db995e94654c" />
 
 Puede ver una versión interactiva [aquí](https://github.com/users/jcrinconv/projects/2/insights/4).
 
