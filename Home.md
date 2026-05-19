@@ -26,7 +26,7 @@
 ## Sprint 3
 - [Retrospectiva Sprint 2](./retrospectiva-sprint-2)
 - [Velocidad Sprint 2](./velocidad-sprint-2)
-- [Diseño de arquitectura](./diseño-arquitectura-sprint-3)
+- [Diseño de arquitectura](./diseño-de-arquitectura-sprint-3)
 - [Estrategia de pruebas](./estrategia-de-pruebas-sprint-3)
 - [Micro-optimizaciones](./micro‐optimizaciones-sprint-3)
 - [Estrategia de caching](./estrategia-de-caching-sprint-3)
