@@ -1,5 +1,6 @@
 Para las micro-optimizaciones, se realizó un análisis de la aplicación con Lint, el cual puede ver a continuación:
-[index.html](https://github.com/user-attachments/files/28038390/index.html)
+
+[lint-result-debug.html](https://github.com/user-attachments/files/28038636/index.html)
 
 
 Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas abajo. Si desea consultar los cambios en el código fuente, puede dirigirse al PR [#91 Fix/micro optimizations]().
