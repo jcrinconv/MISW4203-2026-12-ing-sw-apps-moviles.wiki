@@ -1,6 +1,7 @@
 Para las micro-optimizaciones, se realizó un análisis de la aplicación con Lint, el cual puede ver a continuación:
 
 Antes: [lint-result-debug-base.html](https://github.com/user-attachments/files/28038689/index.html)
+
 Despues: [lint-result-debug.html](https://github.com/user-attachments/files/28038636/index.html)
 
 
