@@ -1,5 +1,7 @@
 Un resumen con los cambios implementados para mejorar la accesibilidad de la aplicación se listan a continuación:
 
+Si desea consultar los cambios en el código fuente, puede dirigirse al PR [#107 Cambios para corregir sugerencias de accesibilidad](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/pull/107).
+
 ### 1. Optimización de Áreas Táctiles (Touch Targets)
 Se identificaron múltiples elementos con áreas de interacción por debajo del estándar recomendado de 48x48dp, lo que dificultaba la navegación para usuarios con movilidad reducida.
 
