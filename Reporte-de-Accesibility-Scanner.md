@@ -3,22 +3,22 @@ A continuación se listan los resultados del análisis de accesibilidad realizad
 ## Report 1
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil** <br>
+### Elemento táctil
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 27dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Elemento táctil** <br>
+### Elemento táctil
 com.misw.app:id/etSearchAlbum <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Contraste del texto** <br>
+### Contraste del texto
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
 
-**Contraste del texto** <br>
+### Contraste del texto
 com.misw.app:id/btnSortName <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
@@ -30,57 +30,57 @@ La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en 
 ## Report 2
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Contraste del texto** <br>
+### Contraste del texto
 com.misw.app:id/btn_cancel <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 1.77. Esta cifra se basa en un color de primer plano estimado de #47492E y un color de fondo estimado de #202016. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/btn_create <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 1.43. Esta cifra se basa en un color de primer plano estimado de #202016 y un color de fondo estimado de #3A3A2E. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/et_album_name <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/et_cover_url <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 com.misw.app:id/et_day <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 com.misw.app:id/et_year <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/et_description <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/btn_cancel <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 com.misw.app:id/btn_create <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/spinner_month <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/spinner_genre <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
@@ -92,7 +92,7 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 ## Report 3
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 [72,580][648,984] <br>
 Este ViewGroup tiene un tamaño fijo y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
@@ -104,27 +104,27 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 ## Report 4
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/et_description <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/btn_cancel <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/btn_create <br> 
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/spinner_genre <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/spinner_record_label <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
@@ -136,22 +136,22 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 ## Report 5
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil** <br>
+### Elemento táctil 
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 27dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Elemento táctil** <br>
+### Elemento táctil 
 com.misw.app:id/etSearchAlbum <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/btnSortName <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
@@ -163,22 +163,22 @@ La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en 
 ## Report 6
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil** <br>
+### Elemento táctil 
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 27dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Elemento táctil** <br>
+### Elemento táctil 
 com.misw.app:id/etSearchAlbum <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/buttonCreate <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/btnSortName <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF4081. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
@@ -190,7 +190,7 @@ La relación de contraste del texto del elemento es 3.33. Esta cifra se basa en 
 ## Report 7
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil** <br>
+### Elemento táctil 
 com.misw.app:id/btnAssociateTracks <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 El tamaño de este elemento es 36dp x 36dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?
@@ -202,37 +202,37 @@ El tamaño de este elemento es 36dp x 36dp. ¿Por qué no aumentas la anchura de
 ## Report 8
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/btnCancel <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 1.43. Esta cifra se basa en un color de primer plano estimado de #3A3A2E y un color de fondo estimado de #202016. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
 
-**Contraste del texto** <br>
+### Contraste del texto 
 com.misw.app:id/btnAssociate <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 1.43. Esta cifra se basa en un color de primer plano estimado de #202016 y un color de fondo estimado de #3A3A2E. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/etTrackName <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 com.misw.app:id/btnCancel <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto 
 [48,520][322,664] <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 [398,520][672,664] <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 [316,1400][672,1512] <br>
 Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
@@ -251,12 +251,12 @@ No hay sugerencias
 ## Report 10
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil **<br>
+### Elemento táctil 
 com.misw.app:id/etSearchAlbum <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
 
-**Contraste de la imagen** <br>
+### Contraste de la imagen
 com.misw.app:id/ivMusicianImage <br>
 ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen? <br>
 La relación de contraste de la imagen es 1.60. Esta relación se basa en un color de primer plano estimado de #686666 y un color de fondo estimado de #494848. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
@@ -275,7 +275,7 @@ No hay sugerencias
 ## Report 12
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Elemento táctil** <br>
+### Elemento táctil
 com.misw.app:id/etSearchAlbum <br>
 ¿Por qué no agrandas este elemento en el que se puede hacer clic? <br>
 Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
@@ -287,7 +287,7 @@ Este elemento tiene una altura de 21dp. ¿Por qué no la aumentas a 48dp o a un 
 ## Report 13
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 com.misw.app:id/etSearch <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
@@ -299,12 +299,12 @@ Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 ## Report 14
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Ajuste de texto** <br>
+### Ajuste de texto
 com.misw.app:id/etSearch <br>
 Esta TextView tiene una altura fija y un texto ajustable. <br>
 Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
-**Texto no expuesto** <br>
+### Texto no expuesto
 [32,811][688,1496] <br>
 Posible texto detectado: The most relevant alb um of Ruben Blades <br>
 Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
@@ -316,27 +316,27 @@ Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de 
 ## Report 15
 A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinilos-E15. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-**Contraste de la imagen** <br>
+### Contraste de la imagen
 com.misw.app:id/iv_chevron <br>
 ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen? <br>
 La relación de contraste de la imagen es 1.16. Esta relación se basa en un color de primer plano estimado de #0E0E0E y un color de fondo estimado de #1E1E1E. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
 
-**Contraste de la imagen** <br>
+### Contraste de la imagen 
 com.misw.app:id/iv_menu_icon <br>
 ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen? <br>
 La relación de contraste de la imagen es 1.16. Esta relación se basa en un color de primer plano estimado de #0E0E0E y un color de fondo estimado de #1E1E1E. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
 
-**Contraste de la imagen** <br>
+### Contraste de la imagen 
 com.misw.app:id/iv_menu_icon <br>
 ¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen? <br>
 La relación de contraste de la imagen es 1.16. Esta relación se basa en un color de primer plano estimado de #0E0E0E y un color de fondo estimado de #1E1E1E. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
 
-**Contraste del texto** <br>
+### Contraste del texto
 com.misw.app:id/tv_menu_subtitle <br>
 ¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento? <br>
 La relación de contraste del texto del elemento es 1.16. Esta cifra se basa en un color de primer plano estimado de #0E0E0E y un color de fondo estimado de #1E1E1E. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
 
-**Texto no expuesto** <br>
+### Texto no expuesto 
 com.misw.app:id/include_artists <br>
 Hemos detectado varios textos que posiblemente no se estén mostrando, incluido "manollo@caracol.com.co". <br>
 Es posible que este elemento no muestre su contenido a los servicios de accesibilidad.
