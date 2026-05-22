@@ -14,6 +14,8 @@ Se identificaron múltiples elementos con áreas de interacción por debajo del 
 - etSearchAlbum / etSearch (Barras de búsqueda): Optimizadas para garantizar 48dp de altura interactiva.
 - btnAssociateTracks (Botón FAB en Detalle de Álbum): Incrementado de 36dp a 48dp.btn_cancel y btn_create (Formularios): Ajustados con wrap_content y padding para permitir crecimiento dinámico.
 
+***
+
 ### 2. Contraste Cromático y Visibilidad
 Se corrigieron ratios de contraste críticos en texto e iconografía que impedían la legibilidad a usuarios con baja visión o en condiciones de alta luminosidad.
 
@@ -27,6 +29,8 @@ Se corrigieron ratios de contraste críticos en texto e iconografía que impedí
 
 **Separación Visual:** Se modificó el fondo de las tarjetas (CardView) de #1E1E1E a #2A2A2A para mejorar la definición de los componentes sobre el fondo negro (#0E0E0E).
 
+***
+
 ### 3. Escalabilidad de Texto (Text Scaling)
 Se resolvieron errores de "Ajuste de Texto" donde elementos con alturas rígidas provocaban el recorte (clipping) del contenido al aumentar el tamaño de fuente del sistema.
 
@@ -35,6 +39,8 @@ Se resolvieron errores de "Ajuste de Texto" donde elementos con alturas rígidas
 **Campos de Texto Multilínea:** En el campo de descripción del álbum, se sustituyó la altura fija de 120dp por android:minLines="5", permitiendo que el contenedor se expanda fluidamente según el volumen de texto y la escala del sistema.
 
 **Spinners y Menús:** Se añadió android:dropDownHeight="wrap_content" y se rediseñó item_spinner.xml con paddings dinámicos para evitar que las opciones de selección quedaran ocultas al escalar el texto.
+
+***
 
 ### 4. Exposición de Contenido (Screen Readers)
 Se corrigieron advertencias de "Texto no expuesto" para asegurar que los servicios de asistencia (TalkBack) transmitan toda la información relevante.
