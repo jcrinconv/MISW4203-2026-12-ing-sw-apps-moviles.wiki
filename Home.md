@@ -30,5 +30,6 @@
 - [Estrategia de pruebas](./estrategia-de-pruebas-sprint-3)
 - [Micro-optimizaciones](./micro‐optimizaciones-sprint-3)
 - [Estrategia de caching](./estrategia-de-caching-sprint-3)
+- [Perfilamiento](./perfilamiento-sprint-3)
 - [Mejoras de accesibilidad](./mejoras-de-accesibilidad)
 - [Evidencia de reuniones](./reuniones-sprint-3)
