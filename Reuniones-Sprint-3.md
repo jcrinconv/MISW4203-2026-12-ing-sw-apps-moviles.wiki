@@ -4,3 +4,4 @@
 
 ## Semana 8
 - [Reunión lunes 18/05/26](https://youtu.be/XZ12bhLqNDw)
+- [Reunión jueves 21/05/26](https://youtu.be/nyyn9oKmdvY)
