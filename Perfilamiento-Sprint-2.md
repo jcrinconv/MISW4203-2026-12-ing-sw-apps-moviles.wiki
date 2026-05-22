@@ -1,6 +1,6 @@
 Puede consultar el documento con los resultados del perfilamiento en el siguiente enlace:
 
-- [Perfilamiento y resultados](https://uniandes-my.sharepoint.com/:x:/g/personal/l_restrepop_uniandes_edu_co/IQCo_B3qvJLvQKTCt_71Ue0yAeptMgws0lv6kyg7E_LIFGc)
+- [Perfilamiento y resultados Sprint 2](https://uniandes-my.sharepoint.com/:x:/g/personal/l_restrepop_uniandes_edu_co/IQCo_B3qvJLvQKTCt_71Ue0yAeptMgws0lv6kyg7E_LIFGc)
 
 En el documento encontrará el listado de micro-optimizaciones realizadas, metodología de análisis, recopilación de datos por cada dispositivo, análisis de resultados, y conclusión.
 
