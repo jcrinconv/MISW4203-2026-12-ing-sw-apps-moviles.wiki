@@ -218,4 +218,6 @@ En el Sprint 3 se extiende la estrategia de caching del Sprint 2 en tres dimensi
 | Glide | Red, memoria de imágenes, UX | LRU automático (memoria + disco) | 
 | Micro-optimizaciones | CPU, GPU, memoria | Caching de instancias, reducción de jerarquía, limpieza de recursos | 
 
-Tecnologías: Glide 5.0.7 · OkHttp3 5.3.2 · Retrofit2 3.0.0 · Kotlin Coroutines
+---
+
+**Tecnologías:** Glide 5.0.7 · OkHttp3 5.3.2 · Retrofit2 3.0.0 · Kotlin Coroutines
