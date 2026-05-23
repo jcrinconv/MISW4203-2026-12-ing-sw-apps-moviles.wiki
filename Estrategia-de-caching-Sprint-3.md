@@ -1,10 +1,10 @@
-Estrategias de Caching - Optimización de Memoria
+# Estrategias de Caching - Optimización de Memoria
 
 ## 1. Continuidad desde Sprint 1
 
 ### 1.1 Estrategias de caching que continúan activas
 
-Las estretegias implementadas en el Sprint 2 se mantienen como base del sistema de caché de la aplicación:
+Las estrategias implementadas en el Sprint 2 se mantienen como base del sistema de caché de la aplicación:
 
 | Estrategia | Recurso optimizado | Mecanismo |
 |------------|--------------------|-----------|
@@ -28,7 +28,7 @@ El patrón Cache- Aside sigue operando en todos los repositorios existentes:
 
 ### 2.1 Refactorización de CacheManager - eliminación de dependencia de Context
 
-**Caso optimizado:** En el Sprint 2, `CachManager` requería un `Context` como parámetro en cada llamada a `getInstance(context)`, acoplando el sistema de caché a la capa de Android y dificultando su uso en capas de datos puras.
+**Caso optimizado:** En el Sprint 2, `CacheManager` requería un `Context` como parámetro en cada llamada a `getInstance(context)`, acoplando el sistema de caché a la capa de Android y dificultando su uso en capas de datos puras.
 
 **Optimización implementada:** `CacheManager` fue refactorizado para ser independiente del contexto. Todas las llamadas pasaron de:
 
@@ -43,10 +43,10 @@ a:
 ```kotlin
 // Sprint 3
 CacheManager.getInstance().getAlbums()
-CacheManager.getInstnace().addAlbums()
+CacheManager.getInstance().addAlbums()
 ```
 
-**Beneficio:** El `CacheManager` ahora puede ser consumido desde cualquier capa sin necesidad de propagar el `Context`, simplificando los repositorios y reduciendo el aoplamiento arquitectural.
+**Beneficio:** El `CacheManager` ahora puede ser consumido desde cualquier capa sin necesidad de propagar el `Context`, simplificando los repositorios y reduciendo el acoplamiento arquitectural.
 
 ### 2.2 Caching de detalle de coleccionista
 
@@ -67,11 +67,11 @@ override suspend fun getCollectorById(id: Int): Collector {
 }
 ```
 
-**Beneficio observable:** La segunda apertura del detalle de un coleccionista resuleve su información en memoria (~ms) sin llamadas a red, reduciendo la latencia percibida y el consumo de datos.
+**Beneficio observable:** La segunda apertura del detalle de un coleccionista resuelve su información en memoria (~ms) sin llamadas a red, reduciendo la latencia percibida y el consumo de datos.
 
 ### 2.3 Caching de datos de formulario (Géneros y Sellos Discográficos)
 
-Para el formulario de creación de un ábum, como existe la posibilidad de obtener los géneros y sellos discográficos de manera remota, se incorporó caché para almacenar sus datos. Ejemplo:
+Para el formulario de creación de un álbum, como existe la posibilidad de obtener los géneros y sellos discográficos de manera remota, se incorporó caché para almacenar sus datos. Ejemplo:
 
 ```kotlin
 override suspend fun getGenres(): List<String> {
@@ -187,9 +187,9 @@ override suspend fun addTrack(albumId: Int, track: TrackRequest): Track {
 
 | Pantalla | Caché de datos | Caché de imágenes | Beneficio observable |
 |----------|----------------|-------------------|---------------------|
-| Lista de álbumes | `getAlbums()` → lista en memoria | Portadas via Glide | Segunda visita instantánea, scroll fuido |
+| Lista de álbumes | `getAlbums()` → lista en memoria | Portadas via Glide | Segunda visita instantánea, scroll fluido |
 | Detalle de álbum | `getAlbumDetail(id)` → mapa por ID | Portada grande via Glide | Revisitar mismo álbum sin espera | 
-| Crear álbum | `getGenres()` + `getRecordLabels()` → listas en memoria | - | Formlario abre sin llamadas a red en segunda apertura | 
+| Crear álbum | `getGenres()` + `getRecordLabels()` → listas en memoria | - | Formulario abre sin llamadas a red en segunda apertura | 
 | | `clearAlbums()` tras éxito | - | Listado de álbumes siempre refleja el álbum añadido | 
 | Asociar canción | `clearAlbumDetail()` tras éxito | - | Detalle del álbum siempre refleja tracks actualizados | Lista de músicos | `getMusicians()` → lista en memoria | Fotos via Glide | Navegación sin recarga |
 | Detalle de músico | `getMusicianById(id)` + `getPerformerPrizes(id)` | Foto via Glide | Premios y datos cargados al instante |
