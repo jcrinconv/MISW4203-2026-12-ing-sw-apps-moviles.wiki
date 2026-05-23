@@ -11,16 +11,16 @@ Las estrategias implementadas en el Sprint 2 se mantienen como base del sistema 
 | CacheManager | Red, latencia, batería | Singleton en memoria con Cache-Aside |
 | Glide | Red, memoria con imágenes, UX | LRU automático (memoria + disco) |
 
-El patrón Cache- Aside sigue operando en todos los repositorios existentes: 
+El patrón Cache-Aside sigue operando en todos los repositorios existentes: 
 
 | Repositorio | Método | Dato cacheado |
 |-------------|--------|---------------|
-| `AlbumRepositoryImpl `| `getAlbums()` | Lista de álbumes |
-| `AlbumRepositoryImpl `| `getAlbumById(id)` | Detalle de álbum por ID |
-| `MusicianRepositoryImpl `| `getMusicians()` | Lista de músicos | 
-| `MusicianRepositoryImpl `| `getMusicianById(id)` | Detalle de músico por ID |
-| `MusicianRepositoryImpl `| `getPerformerPrizesByMusicianId(id)` | Premios por músico |
-| `CollectorRepositoryImpl `| `getCollectors()` | Lista de coleccionistas |
+| `AlbumRepositoryImpl`| `getAlbums()` | Lista de álbumes |
+| `AlbumRepositoryImpl`| `getAlbumById(id)` | Detalle de álbum por ID |
+| `MusicianRepositoryImpl`| `getMusicians()` | Lista de músicos | 
+| `MusicianRepositoryImpl`| `getMusicianById(id)` | Detalle de músico por ID |
+| `MusicianRepositoryImpl`| `getPerformerPrizesByMusicianId(id)` | Premios por músico |
+| `CollectorRepositoryImpl`| `getCollectors()` | Lista de coleccionistas |
 
 ---
 
