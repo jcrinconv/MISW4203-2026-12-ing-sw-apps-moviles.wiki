@@ -6,7 +6,9 @@ Para las micro-optimizaciones, se realizó un análisis de la aplicación con Li
 
 Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas abajo. Si desea consultar los cambios en el código fuente, puede dirigirse al PR [#104 Feature/microoptimizaciones 2](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/pull/104).
 
- **1. Rendimiento de Red - Caching de servicios Retrofit**
+---
+
+### 1. Rendimiento de Red - Caching de servicios Retrofit**
 
    **Caso a optimizar**: En RetrofitClient.kt, los tres servicios de API se recrean en cada acceso mediante reflexión (Cada acceso invoca retrofit.create() con reflexión interna):
 
@@ -17,7 +19,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
  **Optimización**: Cachear cada instancia en una variable privada, recreándola solo cuando cambie la baseUrl. Esto elimina el costo de reflexión en cada llamada a la red.
 
   ---
-  **2. Renderizado de Tracks — Inflado manual vs RecyclerView**
+### 2. Renderizado de Tracks — Inflado manual vs RecyclerView**
   
   **Caso a optimizar**: En AlbumDetailFragment.kt, cada vez que el observer emite un álbum, se destruyen y recrean todas las vistas de tracks sin reciclaje:
 
@@ -33,7 +35,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
   TrackAdapter existente. DiffUtil solo actualizará los ítems que cambiaron, sin destruir y recrear toda la lista.
 
   ---
-  **3. Objetos Pesados — SimpleDateFormat creado por llamada**
+### 3. Objetos Pesados — SimpleDateFormat creado por llamada**
   
   **Caso a optimizar**: En AlbumDetailFragment.kt y MusicianDetailFragment.kt, se instancian dos objetos SimpleDateFormat en cada invocación de formatDate(). Son objetos pesados (incluyen calendarios e información de locale internamente):
 
@@ -45,7 +47,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
    es locale-independiente) para evitar además el warning de campo estático con Locale.getDefault().
 
   ---
-  **4. Rendimiento Gráfico — Viewport excesivo en vector drawable**
+## 4. Rendimiento Gráfico — Viewport excesivo en vector drawable**
   
   **Caso a optimizar**: ic_search.xml declara un viewport de 512×510 unidades pero se renderiza en 24×24dp. Esta discrepancia obliga al sistema a procesar una cantidad de puntos de path mucho mayor de la necesaria:
 
@@ -57,7 +59,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
   **Optimización**: Normalizar el viewport a 24×24 (o 100×100) reescalando los valores del pathData proporcionalmente. Esto reduce el trabajo del renderizador de vectores sin cambiar la apariencia visual.
 
   ---
-  **5. Jerarquía de Layouts — layout_weight dentro de LinearLayout anidados**
+### 5. Jerarquía de Layouts — layout_weight dentro de LinearLayout anidados**
 
   **Caso a optimizar**: En fragment_album_list.xml, hay dos botones con layout_weight dentro de un LinearLayout que a su vez está dentro de un MaterialCardView dentro de un ConstraintLayout:
 
@@ -70,7 +72,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
   que impone layout_weight.
 
   ---
-  **6. Overdraw — Fondo redundante en AppBarLayout**
+### 6. Overdraw — Fondo redundante en AppBarLayout**
   
   **Caso a optimizar**: En fragment_album_detail.xml, el AppBarLayout declara android:background="@color/background", el mismo color definido como android:windowBackground en el tema de la app:
 
@@ -84,7 +86,7 @@ Basado en estas sugerencias, se realizaron las micro-optimizaciones listadas aba
   **Optimización**: Eliminar android:background del AppBarLayout. El sistema ya pinta ese fondo una vez a través del tema; dibujarlo de nuevo es overdraw innecesario.
 
   ---
-  **7. Limpieza de Recursos — Recursos no usados**
+### 7. Limpieza de Recursos — Recursos no usados**
   
   **Caso a optimizar**: Los siguientes recursos existen en el proyecto pero no están referenciados en el código ni en los layouts:
 
