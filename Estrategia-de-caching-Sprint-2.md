@@ -1,7 +1,4 @@
 # Estrategias de Caching - Optimización de Memoria
-## MISW4203 - Aplicación Móvil Vinilos
-
----
 
 ## 1. Estrategia: Caché en Memoria (CacheManager)
 
