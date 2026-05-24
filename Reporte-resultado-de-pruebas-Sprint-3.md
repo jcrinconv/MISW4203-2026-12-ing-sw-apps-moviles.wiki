@@ -308,6 +308,17 @@ Todas las issues de prioridad crítica y alta fueron corregidas y validadas en e
 | Positivo: Navegación hacia atrás | Back button regresa al listado de coleccionistas | ✅ |
 | Negativo: Error de carga | Se muestra estado de error cuando la API falla | ✅ |
 
+#### Hallazgos
+Cuando se navega a coleccionista, esta habilitada la posibilidad de ver el listado de artistas favoritos.
+En caso de ser un cantante, se puede ver el detalle del cantante.
+Si es una banda, falla la carga, porque no se tiene implementado esa característica. 
+Se requiere implementar la funcionalidad, o ajustar el mensaje de retorno error.
+
+https://github.com/user-attachments/assets/3e15ab43-7bbb-482c-8829-02c05ab9338a
+
+
+Issue creada: [HU06-FIX01 - Ajuste en detalle de coleccionista al ver detalle artista favorito - banda](https://github.com/users/jcrinconv/projects/2?pane=issue&itemId=191413415&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C110)
+
 ### 8.2 HU07 — Crear álbum
 
 | Escenario | Criterio de Aceptación | Resultado |
