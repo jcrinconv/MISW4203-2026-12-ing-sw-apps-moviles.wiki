@@ -1,5 +1,5 @@
 ### Estrategia de pruebas 
-[Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/je_hernandezc1_uniandes_edu_co/IQDAkoplASOSSLvROmYrZOsoARwzTyizXKVTPkwUXvNpf6o?e=KYyFua)
+[Documento de estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/je_hernandezc1_uniandes_edu_co/IQCDEJecbqz8Q6UuPUaF15E-ARvxg6xoa4GxA612-VWI8x0?e=k9nd1R)
 
 ## Reporte de pruebas
 [Documento de reporte de pruebas](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Reporte-resultado-de-pruebas-Sprint-3)
