@@ -193,5 +193,5 @@ Build Analyzer results available
 
 ```
 
-<img width="1250" height="850" alt="image" src="https://github.com/user-attachments/assets/d46270ab-c287-4f16-a9a6-c93f89cde56a" />
+<img width="1250" height="650" alt="image" src="https://github.com/user-attachments/assets/d46270ab-c287-4f16-a9a6-c93f89cde56a" />
 
