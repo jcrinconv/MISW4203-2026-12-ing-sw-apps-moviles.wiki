@@ -319,6 +319,8 @@ https://github.com/user-attachments/assets/3e15ab43-7bbb-482c-8829-02c05ab9338a
 
 Issue creada: [HU06-FIX01 - Ajuste en detalle de coleccionista al ver detalle artista favorito - banda](https://github.com/users/jcrinconv/projects/2?pane=issue&itemId=191413415&issue=jcrinconv%7CMISW4203-2026-12-ing-sw-apps-moviles%7C110)
 
+Importante: La issue no ha sido asignada, debería hacerse el planning del sprint 4 para asignar responsable, e incluirla dentro del mismo.
+
 ### 8.2 HU07 — Crear álbum
 
 | Escenario | Criterio de Aceptación | Resultado |
