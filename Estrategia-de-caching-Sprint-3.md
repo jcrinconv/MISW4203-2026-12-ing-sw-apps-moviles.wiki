@@ -202,15 +202,15 @@ override suspend fun addTrack(albumId: Int, track: TrackRequest): Track {
 
 Referencia: `Perfilamiento y resultados Sprint 3.xlsx`
 
-Las micro-optimizaciones implementadas se correlacionan directamente con cambios observables en las métricas de memoria y concurrencia obtenidas durante el perfilamiento:
+Las estrategias de caching implementadas se correlacionan directamente con cambios observables en las métricas de memoria y concurrencia obtenidas durante el perfilamiento:
 
-- **Gestión de hilos y concurrencia:** Las optimizaciones relacionadas con RecyclerView, DiffUtil y caching de Retrofit ayudan a reducir trabajo redundante en el UI Thread y estabilizar parcialmente la cantidad de hilos en varias HUs, especialmente en Android 13. En Android 15 y 16 el comportamiento es más variable debido a los mecanismos internos de scheduling y distribución automática de tareas presentes en versiones recientes del sistema operativo.
+- **Gestión de hilos y concurrencia:** El uso de CacheManager, Glide y caching de servicios Retrofit reduce operaciones repetitivas de red y recreaciones innecesarias de objetos, contribuyendo a estabilizar parcialmente la cantidad de hilos en varias HUs, especialmente en Android 13. En Android 15 y 16 el comportamiento es más variable debido a mecanismos internos de scheduling y administración de tareas.
 
-- **Consumo de memoria:** La reutilización de objetos pesados como SimpleDateFormat, junto con la reducción de recreaciones innecesarias de vistas y servicios Retrofit, contribuye a disminuir el uso de memoria en varias historias de usuario. Sin embargo, DiffUtil y RecyclerView requieren estructuras auxiliares para calcular diferencias y reciclar vistas, por lo que algunas HUs presentan incrementos moderados de RAM, particularmente en Android 15 y 16.
+- **Consumo de memoria:** La reutilización de datos cacheados y de objetos pesados como SimpleDateFormat ayuda a disminuir recreaciones innecesarias en memoria. Sin embargo, optimizaciones como RecyclerView y DiffUtil requieren estructuras auxiliares para reciclar vistas y calcular diferencias, por lo que algunas HUs presentan incrementos moderados de RAM, particularmente en Android 15 y 16.
 
-- **Renderizado y trabajo de UI:** La eliminación de overdraw innecesario, la optimización de vector drawables y la migración desde inflado manual de vistas hacia RecyclerView reducen operaciones redundantes de renderizado y recreación de layouts. Aunque el impacto es más visible en dispositivos con Android 13, estas mejoras contribuyen a estabilizar el comportamiento general de la interfaz en todos los dispositivos evaluados.
+- **Renderizado y trabajo de UI:** La reutilización de datos en caché reduce recargas completas de pantallas y solicitudes HTTP redundantes. Adicionalmente, optimizaciones como la reducción de overdraw, el caching de instancias Retrofit y la migración hacia RecyclerView disminuyen trabajo redundante de UI y recreación innecesaria de layouts.
 
-Las micro-optimizaciones actúan como una estrategia de reducción de trabajo redundante al intercambiar un pequeño costo adicional de memoria auxiliar por una mejor reutilización de recursos, menor recreación de vistas y una gestión más eficiente de operaciones repetitivas de UI y red.
+Las estrategias de caching y micro-optimizaciones actúan conjuntamente como mecanismos de reducción de trabajo redundante, intercambiando un pequeño costo adicional de memoria auxiliar por ahorro en tiempo de respuesta, reutilización de recursos y menor cantidad de operaciones repetitivas de UI y red.
 
 ---
 
