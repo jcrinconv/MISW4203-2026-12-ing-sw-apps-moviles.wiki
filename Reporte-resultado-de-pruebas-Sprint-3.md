@@ -8,7 +8,7 @@ Para ver el detalle de los resultados de desempeño y accesibilidad, dirigirse a
 [Micro-optimizaciones Sprint 3](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/micro%E2%80%90optimizaciones-sprint-3)
 [Perfilamiento Sprint 3](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/perfilamiento-sprint-3)
 [Mejoras de accesibilidad](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Mejoras-de-accesibilidad)
-[Reporte Accessibility Scanner](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/Reporte-de-Accessibility-Scanner)
+[Reporte Accessibility Scanner](https://github.com/jcrinconv/MISW4203-2026-12-ing-sw-apps-moviles/wiki/reporte-de-accesibility-scanner)
 
 ---
 
