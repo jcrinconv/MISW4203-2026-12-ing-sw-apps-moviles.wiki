@@ -163,7 +163,7 @@ Glide gestiona automáticamente un **caché de dos niveles** (memoria LRU + disc
 
 ## 5. Correlación con Perfilamiento
 
-Referencia: `Perfilamiento y resultados.xlsx`
+Referencia: `Perfilamiento y resultados Sprint 2.xlsx`
 
 Las estrategias de caché implementadas se correlacionan directamente con mejoras en las métricas de rendimiento:
 
